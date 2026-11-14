@@ -1,0 +1,18 @@
+
+# Dependências
+node_modules/
+
+# Variáveis de ambiente e senhas
+.env
+.env.*
+!.env.example
+
+# Arquivos gerados
+dist/
+build/
+
+# Expo
+.expo/
+
+# Logs
+npm-debug.log*
